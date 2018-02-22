@@ -50,15 +50,15 @@ This tutorial was tested successfully in Ubuntu 14.04, ROS-indigo with OpenCV 3.
 
 # 4. Tutorial
 
-## Install relevant packages/software: 
+* Section 1: [Installation of relevant dependencies/packages](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/Installation)
 
-## iRobot Create2 robot teleoperation control with Keyboard:
+* Section 2: [iRobot Create2 robot teleoperation control with Keyboard](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/iRobot-control-with-a-keyboard)
 
-## Rotate the robot to follow a person's face (using HAAR cascade filter and openCV):
+* Section 3: [Rotate the robot to follow a person's face (using HAAR cascade filter and openCV)](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/Robot-control-with-face-tracking)
 
-## Move the robot to follow a green color object (using openCV): 
+* Section 4: [Move the robot to follow a green color object (using openCV)](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/Robot-control-with-colored-object-detection)
 
-## Optional extensions - iRobot Remote control with a gamepad: 
+* Section 5: [Optional extension - iRobot Remote control with a Gamepad/Joystick](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/Robot-control-with-Joystick)
 
 
 # Summary  
