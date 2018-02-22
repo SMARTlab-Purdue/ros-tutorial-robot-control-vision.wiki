@@ -156,5 +156,5 @@ def callback(data):
 
 - When you place a green colored object in front of the webcam the turtlesim/create2 robot will move towards it
 
-- The video for final deliverable can be accessed here <https://youtu.be/-P3i7L_g1OM>
+- A demonstration video is available here: <https://youtu.be/-P3i7L_g1OM>
 
