@@ -6,7 +6,7 @@ Follow the below steps:
 
 * Create a python file in your scripts folder and name it detect_face.py. 
 * Save the script in your ```ros_package/scripts``` folder. Alternatively, download the ROS package called irobot_vision_tutorial supplied with this tutorial. 
-* Add the following code in this script. We detail each segment of the code below.
+* Add the following code to this script. We detail each segment of the code below.
 
 ``` bash 
 #!/usr/bin/env python
@@ -120,9 +120,10 @@ def callback(data):
 
 ##  Step 3: Make iRobot rotate based on the location of person's face on the camera image.
 
-- If you have the robot installed with a camera, then run the above nodes and launch the icreate ``` roslaunch ca_driver create_2.launch```  drivers and usb_cam node ``` rosrun usb_cam usb_node ``` 
+- If you have the robot installed with a camera, then run the above nodes and launch the create2 driver 
+``` roslaunch ca_driver create_2.launch```  drivers and usb_cam node ``` rosrun usb_cam usb_node ``` 
 
-- The video for final deliverable can be accessed here <https://youtu.be/ZyD-bbF6ts4>
+- A demonstration video for this section is available here: <https://youtu.be/ZyD-bbF6ts4>
 
 ##  Step 4: Make turtlesim rotate
 
