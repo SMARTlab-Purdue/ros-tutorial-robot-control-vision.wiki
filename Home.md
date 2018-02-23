@@ -1,10 +1,10 @@
 ROS tutorial by Purdue SMART lab: iRobot Create2 teleoperation and Computer Vision based object detection for mobile robot control.
 
-# 1. Objectives
+# Objectives
 This ROS tutorial provides an overview of teleoperating (control) an iRobot create2 (roomba) mobile robot. Then, we look at ways to make use of the robot to track a ball/person using openCV algorithms. For those who do not have a creat2 robot, we also show a case of controlling a turtlebot in simulation (instead of iRobot control) in this tutorial. 
 Additionally, this tutorial will help you learn some basics of computer vision and robot control methods in ROS.
 
-Demonstration video:
+## Demonstration video:
 Please watch the videos below to get an idea of what is expected to be achieved by this tutorial.
 
 <https://www.youtube.com/watch?v=ZyD-bbF6ts4>
@@ -17,8 +17,11 @@ Please watch the videos below to get an idea of what is expected to be achieved 
 
 
 
-# 2. Credits
+# Credits
 This tutorial is prepared by Arabinda Samantaray (samantar@purdue.edu) and Shaocheng Luo (scluo@purdue.edu).
+
+The git repository is maintained by Ramviyas Parasuraman (ramviyas@purdue.edu)
+
 We acknowledge the following sources which were used to prepare this tutorial:
 
 - http://wiki.ros.org/ROS/Tutorials
@@ -35,7 +38,7 @@ We acknowledge the following sources which were used to prepare this tutorial:
 
 - ROS joy <http://wiki.ros.org/joy>
 
-# 3. Prerequisites
+# Prerequisites
 A basic background of using Linux-based OS, ROS and OpenCV will be required to understand the following tutorial. If you need some help, please visit:
 
 - http://wiki.ros.org/ROS/Tutorials
@@ -48,7 +51,7 @@ A basic background of using Linux-based OS, ROS and OpenCV will be required to u
 
 This tutorial was tested successfully in Ubuntu 14.04, ROS-indigo with OpenCV 3.0.0.
 
-# 4. Tutorial
+# Tutorial
 
 * Section 1: [Installation of relevant dependencies/packages](https://github.com/SMARTlab-Purdue/ros-tutorial-robot-control-vision/wiki/Installation)
 
@@ -64,6 +67,6 @@ This tutorial was tested successfully in Ubuntu 14.04, ROS-indigo with OpenCV 3.
 # Summary  
 
 After this tutorial, one should gain skills in teleoperating (control) an iRobot create2 robot. This tutorial uses ROS Indigo version and we deployed packages including teleoperation-twist-keyboard, ros-indigo-joy, and OpenCV. 
-We also showed how to control a robot motion using vision based object detection and demonstrated this idea with an iRobot create2 robot. Eventually, we exhibited the use of the robot to track a ball/person using OpenCV algorithms, thus one can learn how to integrate openCV in robot control. We encourage readers to learn more about our other ROS tutorials. 
+We also showed how to control a robot motion using vision-based object detection and demonstrated this idea with an iRobot create2 robot. Eventually, we exhibited the use of the robot to track a ball/person using OpenCV algorithms, thus one can learn how to integrate openCV in robot control. We encourage readers to learn more about our other ROS tutorials. 
 
-If you have any feedback please feel free to reach us through email: Arabinda Samantaray (samantar@purdue.edu) and Shaocheng Luo (scluo@purdue.edu).
+If you have any feedback please feel free to reach the authors through email: Arabinda Samantaray (samantar@purdue.edu) and Shaocheng Luo (scluo@purdue.edu).
